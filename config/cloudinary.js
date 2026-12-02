@@ -12,9 +12,9 @@ const hasUnsignedPreset = Boolean(cloudName && uploadPreset);
 
 if (hasSignedCredentials) {
   cloudinary.config({
-    cloud_name: cloudName,
-    api_key: apiKey,
-    api_secret: apiSecret,
+    cloud_name: 'cqvpzwcx',
+    api_key: '275556818473814',
+    api_secret: 'BALgu0tVCsKgp5k1216UB1nQlfE',
   });
 }
 
@@ -64,7 +64,6 @@ async function uploadImage(file, folder = 'mercaa', req = null) {
     };
   }
 
-  // Fallback jika API Key/Secret Cloudinary belum diisi di .env
   const uploadDir = path.join(__dirname, '..', 'uploads');
   if (!fs.existsSync(uploadDir)) {
     fs.mkdirSync(uploadDir, { recursive: true });
