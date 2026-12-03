@@ -63,7 +63,7 @@ app.use((err, req, res, next) => {
 
 if (!process.env.VERCEL) {
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Server jalan di http://0.0.0.0:${PORT} (Cloudinary configured: ${isCloudinaryConfigured})`);
+    console.log(`Server jalan di http://localhost:${PORT} (Cloudinary configured: ${isCloudinaryConfigured})`);
   });
 }
 
